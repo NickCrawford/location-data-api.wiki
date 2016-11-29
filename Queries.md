@@ -1,5 +1,5 @@
 Select a type of query to learn more:
-+ [Circle Query|circle-query](https://github.com/NickCrawford/location-data-api/wiki/Queries/Circle-Query)
++ [[Circle Query|circle-query]]
 + [[Rectangle/Square Query]]
 + [[Polygon Query]]
 
@@ -18,3 +18,7 @@ Every query is based on a geospatial geometric shape. When finding documents, th
 Using within will only return results that are fully contained inside the given geometry. This means that if you have a polyline stored inside the database and only one of its points was within the given region, that result will be ignored. To specify 'within', simply add `/within/` after the collection name in the http request.
 #### Intersects
 Intersects returns results that have a region or point that is found within the given query region. However, the entire result object does not have to be found within the query region. To use 'intersects', just add `/intersects/` to the http request after the database and collection name. 
+
+## <a id="circle-query"></a>Circle Queries 
+A circle query takes a latitude, longitude, and radius and returns all location objects within that radius.
+`/circle/<lat>,<long>`
