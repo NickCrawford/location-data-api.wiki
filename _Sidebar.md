@@ -1,5 +1,3 @@
-# About
-
-# Setup
-
-# API Documentation
++ [Home]()
++ [Getting Started]()
++ [How To Use]()
