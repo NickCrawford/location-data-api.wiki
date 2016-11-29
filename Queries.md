@@ -24,4 +24,8 @@ A circle query takes a latitude, longitude, and radius and returns all location 
 `/circle/<lat>,<long>/` will return all objects within 100 meters of the given latitude and longitude.  
 `/circle/<lat>,<long>/<max>` will return all objects within the given max radius at the specified latitude and longitude.  
 `/circle/<lat>,<long>/<max>-<min>` 'min' is an optional parameter. Specifying it however will only return objects that are a minimum distance away from the given latitude and longitude. Supplying the min radius (in meters) create a "donut" type query.
-
+#### Examples
+Return all tweets within 100 meters of lat: -41.0 and long: 23.0.  
+`http://localhost:8080/twitterdata/tweets/within/circle/-41.0,23.0`  
+Return all trajectories (polylines) intersecting a circle at lat: 10.5 long: -35.0 with max radius of 50 meters.  
+`http://localhost:8080/portodata/trajectories/intersecting/circle/10.5,-35.0/50`  
