@@ -1,5 +1,5 @@
 Select a type of query to learn more:
-+ [[Circle Query|circle-queries]]
++ [[Circle Query| #circle-queries]]
 + [[Rectangle/Square Query]]
 + [[Polygon Query]]
 
