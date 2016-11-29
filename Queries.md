@@ -5,9 +5,9 @@ Select a type of query to learn more:
 
 ## General Info About Queries
 ### Specifying Database and Collection
-Every query request requires the database name and collection name as the first two parameters:
+Every query request requires the database name and collection name as the first two parameters:  
 `/<db>/<collection>/...`
-An actual example would look something like this:
+An actual example would look something like this:  
 `http://localhost:8080/twitterdata/tweets/`
 The above query will return the first 25 documents in the database and collection specified. This is a good way to test the data in the API.
 
@@ -20,5 +20,8 @@ Using within will only return results that are fully contained inside the given 
 Intersects returns results that have a region or point that is found within the given query region. However, the entire result object does not have to be found within the query region. To use 'intersects', just add `/intersects/` to the http request after the database and collection name. 
 
 ## Circle Queries 
-A circle query takes a latitude, longitude, and radius and returns all location objects within that radius.
-`/circle/<lat>,<long>`
+A circle query takes a latitude, longitude, and radius and returns all location objects within that radius.  
+`/circle/<lat>,<long>/` will return all objects within 100 meters of the given latitude and longitude.  
+`/circle/<lat>,<long>/<max>` will return all objects within the given max radius at the specified latitude and longitude.  
+`/circle/<lat>,<long>/<max>-<min>` 'min' is an optional parameter. Specifying it however will only return objects that are a minimum distance away from the given latitude and longitude. Supplying the min radius (in meters) create a "donut" type query.
+
