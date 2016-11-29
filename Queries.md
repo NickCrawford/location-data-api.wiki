@@ -21,8 +21,10 @@ Intersects returns results that have a region or point that is found within the 
 
 ## Circle Queries 
 A circle query takes a latitude, longitude, and radius and returns all location objects within that radius.  
-`/circle/<lat>,<long>/` will return all objects within 100 meters of the given latitude and longitude.  
+`/circle/<lat>,<long>/` will return all objects within 100 meters of the given latitude and longitude. 
+ 
 `/circle/<lat>,<long>/<max>` will return all objects within the given max radius at the specified latitude and longitude.  
+
 `/circle/<lat>,<long>/<max>-<min>` 'min' is an optional parameter. Specifying it however will only return objects that are a minimum distance away from the given latitude and longitude. Supplying the min radius (in meters) create a "donut" type query.
 #### Examples
 Return all tweets within 100 meters of lat: -41.0 and long: 23.0.  
@@ -34,6 +36,7 @@ Return all trajectories (polylines) intersecting a circle at lat: 10.5 long: -35
 ## Square/Rectangle Queries 
 A rectangle query takes a latitude, longitude, width and height and returns all location objects within that region.  
 `/rect/<lat>,<long>/` will return all objects within a 100 square meter region of the given latitude and longitude. The latitude and longitude are the upper left point in the rectangle.
+
 `/rect/<lat>,<long>/<width>,<height>` will return all objects within the given region at the specified latitude and longitude and width and height (in meters).  
 #### Examples
 
