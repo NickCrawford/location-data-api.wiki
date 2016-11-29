@@ -21,7 +21,7 @@ Intersects returns results that have a region or point that is found within the 
 
 ## Circle Queries 
 A circle query takes a latitude, longitude, and radius and returns all location objects within that radius.  
-`/circle/<lat>,<long>/` will return all objects within 100 meters of the given latitude and longitude. 
+`/circle/<lat>,<long>/` If no radius is specified, a default radius of 100 meters will be used. This example will return all objects within 100 meters of the given latitude and longitude. 
  
 `/circle/<lat>,<long>/<max>` will return all objects within the given max radius at the specified latitude and longitude.  
 
