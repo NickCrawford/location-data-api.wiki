@@ -27,6 +27,6 @@ A circle query takes a latitude, longitude, and radius and returns all location 
 #### Examples
 Return all tweets within 100 meters of lat: -41.0 and long: 23.0.  
 `http://localhost:8080/twitterdata/tweets/within/circle/-41.0,23.0`  
----
+
 Return all trajectories (polylines) intersecting a circle at lat: 10.5 long: -35.0 with max radius of 50 meters.  
 `http://localhost:8080/portodata/trajectories/intersecting/circle/10.5,-35.0/50`  
