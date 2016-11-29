@@ -29,4 +29,12 @@ Return all tweets within 100 meters of lat: -41.0 and long: 23.0.
 `http://localhost:8080/twitterdata/tweets/within/circle/-41.0,23.0`  
 
 Return all trajectories (polylines) intersecting a circle at lat: 10.5 long: -35.0 with max radius of 50 meters.  
-`http://localhost:8080/portodata/trajectories/intersecting/circle/10.5,-35.0/50`  
+`http://localhost:8080/portodata/trajectories/intersecting/circle/10.5,-35.0/50`
+
+## Square/Rectangle Queries 
+A rectangle query takes a latitude, longitude, width and height and returns all location objects within that region.  
+`/rect/<lat>,<long>/` will return all objects within a 100 square meter region of the given latitude and longitude. The latitude and longitude are the upper left point in the rectangle.
+`/rect/<lat>,<long>/<width>,<height>` will return all objects within the given region at the specified latitude and longitude and width and height (in meters).  
+#### Examples
+
+## Polygon Queries
