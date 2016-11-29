@@ -1,3 +1,3 @@
-+ [Home]()
-+ [Getting Started]()
-+ [How To Use]()
++ [Home](Home)
++ [Getting Started](Getting Started)
++ [How To Use](How To Use)
