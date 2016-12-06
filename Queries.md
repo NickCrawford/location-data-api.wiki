@@ -4,12 +4,7 @@ Select a type of query to learn more:
 + [[Polygon Query]]
 
 ## General Info About Queries
-### Specifying Database and Collection
-Every query request requires the database name and collection name as the first two parameters:  
-`/<db>/<collection>/...`
-An actual example would look something like this:  
-`http://localhost:8080/twitterdata/tweets/`
-The above query will return the first 25 documents in the database and collection specified. This is a good way to test the data in the API.
+
 
 ### Within and Intersects
 Every query is based on a geospatial geometric shape. When finding documents, the API can return results that either intersect a shape or results that are fully contained within the given shape.
@@ -31,7 +26,7 @@ Return all tweets within 100 meters of lat: -41.0 and long: 23.0.
 `http://localhost:8080/twitterdata/tweets/within/circle/-41.0,23.0`  
 
 Return all trajectories (polylines) intersecting a circle at lat: 10.5 long: -35.0 with max radius of 50 meters.  
-`http://localhost:8080/portodata/trajectories/intersecting/circle/10.5,-35.0/50`
+`http://localhost:8080/intersects/circle/10.5,-35.0/50`
 
 ## Square/Rectangle Queries 
 A rectangle query takes a latitude, longitude, width and height and returns all location objects within that region.  
